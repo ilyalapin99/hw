@@ -1,0 +1,44 @@
+# Специфично для твоего проекта (базы данных и папки с CSV)
+data/
+*.csv
+*.xlsx
+
+# Виртуальные окружения (Virtual Environments)
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+
+# Jupyter Notebooks и IDE (VS Code, PyCharm)
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+.DS_Store
+.DS_Store?
+ehthumbs.db
+Icon?
+Thumbs.db
+
+*.log
+htmlcov/
+.toml
